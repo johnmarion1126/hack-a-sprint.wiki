@@ -1,6 +1,6 @@
 Resources for the basics of version control
 
 ## Version Control
-* [Branching](./resources/branching.md)
-* [Pull Request](./resources/pull-request.md)
-* [Merge Conflict](./resources/merge-conflict.md)
+* [Branching](https://github.com/johnmarion1126/mos-resources/wiki/Git-Branching)
+* [Pull Request](https://github.com/johnmarion1126/mos-resources/wiki/Git-Pull-Request)
+* [Merge Conflict](https://github.com/johnmarion1126/mos-resources/wiki/Git-Merge-Conflicts)
