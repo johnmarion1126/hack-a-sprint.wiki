@@ -1,4 +1,3 @@
-# Mintbean Open Source Club
 List of resources for the Mintbean Open Source Club. 
 
 ## Projects
