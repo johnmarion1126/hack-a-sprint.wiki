@@ -1,13 +1,10 @@
-List of resources for the Mintbean Open Source Club. 
-
-## [Projects](https://github.com/johnmarion1126/mos-resources/wiki/Projects)
-Design files from current and past projects
+List of resources for Hack-A-Sprint.
 
 ## [Git](https://github.com/johnmarion1126/mos-resources/wiki/Git)
-Resources for the basics of version control
+Resources for version control.
 
 ## [Learning](https://github.com/johnmarion1126/mos-resources/wiki/Learning)
-Resources for learning the tools and frameworks used in the projects 
+Resources for frameworks and other tools.
 
 
 
